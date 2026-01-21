@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  font-family: "Roboto", sans-serif;
+}
+main {
+  width: 100%;
+  height: 100vh;
+  align-items: center;
+}
+main img {
+  width: 40%;
+  height: auto;
+  border-radius: 100%;
+}
+
+.mainn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+p {
+  font-size: 19px;
+  padding: 10px 0;
+}
+
+button {
+  border-radius: 0.3em;
+  padding: 10px;
+  background-color: rgb(255, 100, 100);
+  color: white;
+  font-size: 18px;
+  border-style: none;
+}
+
+.hed {
+  font-size: 300%;
+}
+
+.sec {
+  height: 200px;
+  width: auto;
+  background-color: rgb(237, 247, 250);
+}
+
+.inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10% 0%;
+  height: 295px;
+  width: 418px;
+  background-color: white;
+}
+
+.h2 {
+  display: flex;
+  padding: 5%;
+  justify-content: center;
+  align-items: flex-end;
+  color: blue;
+  font-size: 15px;
+}
+
+#para {
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 10%;
+}
